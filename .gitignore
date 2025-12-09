@@ -1,0 +1,24 @@
+# Default ignored files
+/shelf/
+/httpRequests/
+/dataSources/
+/dataSources.local.xml
+
+# IDE directories
+.idea/
+.vscode/
+/vendor/
+workspace.xml
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
