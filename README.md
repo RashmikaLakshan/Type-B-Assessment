@@ -1,6 +1,6 @@
 # Hello World API - Go Assessment
 
-This repository contains a simple GoLang HTTP API as part of the assessment.  
+This repository implements a simple GoLang HTTP API for the assessment, following clean architecture principles and using Go version 1.23.
 The service exposes a single endpoint `/hello-world` which returns a greeting based on the first letter of the provided name.
 
 ---
